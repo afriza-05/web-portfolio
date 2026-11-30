@@ -7,6 +7,7 @@
 
 ## Catatan Lintas-Semester
 - skripsi-kopi.md
+- cyber-security.md
 
 ## Semester 5
 - semester-5/rekayasa-perangkat-lunak-ii.md
